@@ -23,10 +23,10 @@ A continuació, es mostren visualment exemples representatius de la seua usabili
 
 > *NOTA: A les imatges podem veure el funcionament per adaptar els hàbits i els estats visuals quan acabes o inicies hàbits nous.*
 
-![Captura General Interfície](https://via.placeholder.com/800x450.png?text=FocusFlow+Pantalla+Principal)
+![Captura General Interfície](./docs/ui_main.png)
 *(Interfície principal amb Glassmorphism, colors accent i ombres fosques)*
 
-![Captura Estat tasques completades](https://via.placeholder.com/800x450.png?text=FocusFlow+Tasques+Completades)
+![Captura Estat tasques completades](./docs/ui_completed.png)
 *(Estat mostrant elements interaccionats en verd)*
 
 ---

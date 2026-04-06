@@ -2,6 +2,8 @@
 
 FocusFlow és una aplicació premium per a la gestió d'hàbits organitzada diàriament, desenvolupada seguint l'estàndard d'Spec-Driven Development amb l'ajuda de la Intel·ligència Artificial (Speckit).
 
+**Repositori GitHub:** [https://github.com/a24amin/ActivitatSpeckit](https://github.com/a24amin/ActivitatSpeckit)
+
 ## Característiques:
 - Disseny modern amb Glassmorphism.
 - Sistema de tasques basades en localStorage.
